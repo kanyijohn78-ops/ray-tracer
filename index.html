@@ -7,21 +7,33 @@
     body { font-family: Arial, sans-serif; background: #111; color: #eee; text-align: center; }
     canvas { background: #000; border: 1px solid #555; }
     li { list-style: none; }
+    #controls label { margin: 4px 10px; display: inline-block; }
   </style>
 </head>
 <body>
   <h1>Ray Tracer (Question 14)</h1>
-  <p>Work in progress. Modules will appear here as they are added.</p>
+  <p>Spheres on a checkered floor with shadows, reflection and refraction.</p>
+  <div id="controls"></div>
   <canvas id="canvas" width="600" height="400"></canvas>
+  <p id="info"></p>
 
-  <h3>Progress</h3>
+  <h3>Modules</h3>
   <ul>
-    <li>Camera and rays: waiting</li>
-    <li>Intersection: waiting</li>
-    <li>Shading: waiting</li>
-    <li>Shadows and reflection: waiting</li>
-    <li>Scene: waiting</li>
-    <li>Controls: waiting</li>
+    <li>camera.js: pixel to ray, SSAA</li>
+    <li>intersect.js: ray-sphere and ray-plane</li>
+    <li>shading.js: normals, Phong lighting, materials</li>
+    <li>shadows.js: shadow rays, reflection, refraction</li>
+    <li>scene.js: objects, light, materials</li>
+    <li>ui.js: live controls</li>
+    <li>main.js: render loop</li>
   </ul>
+
+  <script src="shading.js"></script>
+  <script src="camera.js"></script>
+  <script src="intersect.js"></script>
+  <script src="scene.js"></script>
+  <script src="shadows.js"></script>
+  <script src="ui.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
